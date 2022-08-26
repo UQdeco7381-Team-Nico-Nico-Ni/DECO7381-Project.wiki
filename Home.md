@@ -1,1 +1,1 @@
-Welcome to the game_demo wiki!
+[Design Guideline](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/game_demo/wiki/Design-Guideline)
