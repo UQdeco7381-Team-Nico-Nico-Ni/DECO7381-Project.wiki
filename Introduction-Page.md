@@ -21,3 +21,10 @@ Good to have:
 
 We researched several major mobile development methods, After considering the knowledge and technical skills of our members, the difficulty of learning each of these programming languages or frameworks, and the time and money cost of development, we finally decided to use React Native  ("React Native · Learn once, write anywhere", 2022) to develop of this mobile application. With the combination of React Native and Expo (a framework that can build and test the mobile application), we can share the progress of the development as a real app with each team member by simply scanning a QR code. This makes each team member visually stay on the same page through the demo app, greatly improving the efficiency of development. 
 
+
+**For the implementation plan, you can visit [Project Plan](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Project-Plan) Page.**
+
+Reference:
+React Native · Learn once, write anywhere. Reactnative.dev. (2022). Retrieved 12 August 2022, from[ https://reactnative.dev/](https://reactnative.dev/). 
+
+GitHub: Where the world builds software. GitHub. (2022). Retrieved 13 August 2022, from https://github.com/.
