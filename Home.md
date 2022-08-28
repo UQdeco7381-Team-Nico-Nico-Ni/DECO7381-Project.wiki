@@ -3,7 +3,7 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 **A recommended starting place is** ******[Introduction Page](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Introduction-Page).******
 
-### Documentation:
+### Documentation Index:
 [Introduction & Features](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/game_demo/wiki/Introduction-Page)
 
 [Project Plan](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Project-Plan)
