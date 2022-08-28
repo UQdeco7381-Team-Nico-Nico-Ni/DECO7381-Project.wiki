@@ -1,4 +1,4 @@
-# Welcome to the DECO7381-Project WiKi!
+# Welcome to the DECO7381-Project WiKi! - Team Nico Nico Ni
 You can use the navigation bar on the right or below to find the page you're looking for.
 
 **A recommended starting place is** ******[Introduction Page](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Introduction-Page).******
