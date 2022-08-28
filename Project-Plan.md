@@ -4,14 +4,17 @@
 The deliverables of the project will include the following: 
 
 Process deliverables 
-Initial brand and UI design 
-Team meeting logs 
-Statement of work 
-Kickstart style video 
+
+- Initial brand and UI design 
+- Team meeting logs 
+- Statement of work 
+- Kickstart style video 
+
 Product deliverables 
-Kickstart style video 
-Promotional materials (ie. posters, flyers) 
-Final product prototype
+
+- Kickstart style video 
+- Promotional materials (ie. posters, flyers) 
+- Final product prototype
 
 
 ### Assumptions
