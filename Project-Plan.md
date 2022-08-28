@@ -1,6 +1,6 @@
 # Project Plan
 ### Project Deliverables (Project Timeline and Milestones)
-
+![Project Timeline - 1](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/blob/main/documents/images/Timeline-1.jpg)
 The deliverables of the project will include the following: 
 
 Process deliverables 
@@ -57,6 +57,8 @@ The project relies on IT, and each job and task need to be saved and backed up i
 
 Our team collaboration plan includes highlighting personal strengths, developing honest and open communication and sharing knowledge and resources.
 In terms of meeting time, weekly studio face-to-face communication is necessary and very important. On the other hand, our group will also use Microsoft Teams to conduct online discussions when needed. When a deadline is approaching, the frequency of our discussions will increase to 3-4 per week. At the same time, we will hold another meeting the day before the deadline to make sure that the assignments we hand in are free of errors and problems. 
-The team build a team charter for future collaboration (see appendix).
+The team build a [Team Charter](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Team-Charter) for future collaboration.
+
+![Project Timeline - 2](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/blob/main/documents/images/Timeline-2.jpg)
 
 
