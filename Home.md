@@ -8,6 +8,8 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [Project Plan](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Project-Plan)
 
+[Team Charter](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Team-Charter)
+
 ### Design Index:
 [Design Guideline](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/game_demo/wiki/Design-Guideline)
 
