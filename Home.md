@@ -10,6 +10,10 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [Team Charter](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Team-Charter)
 
+[SOW feedback](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/SOW-feedback)
+
+[Week 6 Presentation Feedback](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week-6-Presentation-Feedback)
+
 ### Design Index:
 [Design Guideline](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/game_demo/wiki/Design-Guideline)
 
