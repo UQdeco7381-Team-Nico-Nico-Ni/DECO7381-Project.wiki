@@ -18,7 +18,7 @@ Target audience – what we should do?
 4.Position of bins. Why changes our position? -why made changes? Logical? Knowledge?  
 
 
-- existence application 
+- Check more existence applications for answers 
 
 
 5. Have team collaboration going well? Team meeting is OK? 
