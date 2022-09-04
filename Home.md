@@ -15,6 +15,8 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [UI Design Overviews](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-Overviews)
 
+[UI Component - Garbage Bins](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Component-Garbage-Bins)
+
 ### Code Index:
 
 
