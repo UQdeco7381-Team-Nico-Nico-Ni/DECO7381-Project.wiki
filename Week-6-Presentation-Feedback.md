@@ -18,6 +18,3 @@ From the feedback of presentation, we need to consider about:
  Put the reference of Brisbane City council into the rubbish chose
 	
  For the application type, we prefer to focus on the application of IOS platform.
-
-
-(1 人点赞)
