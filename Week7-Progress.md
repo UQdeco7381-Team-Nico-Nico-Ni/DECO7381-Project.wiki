@@ -37,9 +37,17 @@ We continued our cute design style so that this program is more suitable for kid
 
 # What we need to do next:
 1.How to implement the navigation of our project?
+
+
 2.Consider about the navigation and login, sign up functions.
+
+
 3.The Ui design for different garbage.
+
+
 4.Consider to use cards to replace cartoon image as different garbage.
+
+
 ![1662642533139](https://user-images.githubusercontent.com/110754922/189130020-272dd03e-e528-4664-8361-b676d8efe614.jpg)
 
 
