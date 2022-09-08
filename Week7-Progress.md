@@ -20,7 +20,7 @@ We continued our cute design style so that this program is more suitable for kid
 
 4. We decided we will use Firebase as our database.
 
-What we need to do next:
+# What we need to do next:
 1.How to implement the navigation of our project?
 2.Consider about the navigation and login, sign up functions.
 3.The Ui design for different garbage.
