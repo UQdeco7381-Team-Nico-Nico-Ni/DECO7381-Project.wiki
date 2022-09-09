@@ -26,4 +26,6 @@ The same color scheme as the logo
 
 ### Update 
 @7th Sep <br>
-We're going to change the game interface from the above to the card layout. The card layout will allow us to present the garbage and it's name at the same time in order to reduce misunderstanding and touch by mistake.
+We're going to change the game interface from the above to the card layout. The card layout will allow us to present the garbage and it's name at the same time in order to reduce mis
+![IMG_0128](https://user-images.githubusercontent.com/93024036/189296671-fdc807fd-dbc6-45b8-a024-5b03b7fd945a.PNG)
+understanding and touch by mistake.
