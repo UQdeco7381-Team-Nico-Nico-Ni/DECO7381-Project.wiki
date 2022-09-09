@@ -23,3 +23,7 @@ The same color scheme as the logo
 
 ### Complete
 <br>![Game Completed](https://user-images.githubusercontent.com/100176717/187577351-b677ea28-6b33-4e7e-9eb8-2d66d1bef3ae.png)
+
+### Update 
+### @7 Sep
+We're going to change the game interface from the above to the card layout. The card layout will allow us to present the garbage and it's name at the same time in order to reduce misunderstanding and touch by mistake.
