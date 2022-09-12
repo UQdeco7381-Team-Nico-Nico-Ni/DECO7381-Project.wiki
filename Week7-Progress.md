@@ -45,6 +45,6 @@ We continued our cute design style so that this program is more suitable for kid
 4.Consider to use cards to replace cartoon image as different garbage.
 
 
-![1662642533139](https://user-images.githubusercontent.com/110754922/189130020-272dd03e-e528-4664-8361-b676d8efe614.jpg)
+![189296671-fdc807fd-dbc6-45b8-a024-5b03b7fd945a](https://user-images.githubusercontent.com/93024036/189639916-9a782621-9383-474c-95cd-797afd0aa730.png)
 
 
