@@ -19,10 +19,8 @@ We continued our cute design style so that this program is more suitable for kid
 
 2.We chose the design for different functions and buttons.
 
+![188544763-9d23435c-24be-4b30-928d-9c0d127b0d28](https://user-images.githubusercontent.com/93024036/189639685-bb46332c-38b8-4e3d-b22c-b1f475230a91.png)
 
-![0fd5e6a2c95103a05848aa05e5e058e](https://user-images.githubusercontent.com/110754922/189128560-9548469d-01de-453a-b99b-4b31965bb392.png)
-![c6d8e8942772568a89e73a512668c0c](https://user-images.githubusercontent.com/110754922/189128582-d62b14d2-9419-434a-a1e1-deabd9e45c69.png)
-![f770d185c33d5eecf81afa1dfa6638b](https://user-images.githubusercontent.com/110754922/189128621-33011799-28fb-4b8a-8f6b-5b8ad2f9aa6d.png)
 
 3.We finished our site map.
 
