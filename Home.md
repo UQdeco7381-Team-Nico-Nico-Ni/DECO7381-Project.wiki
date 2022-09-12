@@ -27,6 +27,8 @@ You can use the navigation bar on the right or below to find the page you're loo
 [UI Component - Buttons](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Component---Buttons)
 
 ### Code Index:
+[Tech Frameworks and Features](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Tech-Frameworks-and-Features)
+
 [MVP Iteration One](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/MVP-Iteration-One)
 
 [MVP Iteration Two](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/MVP-Iteration-Two)
