@@ -16,4 +16,7 @@ Axios is used for simplify the communicate between front-end and and back-end th
 
 Firebase handle the back-end data and management of authentication like sign in/sign up and login. It is cloud based platform which allows to work remotely and updates in real-time.
 
+# Other libraries
+* react-native-async-storage: Use for Store the data locally.
+
 
