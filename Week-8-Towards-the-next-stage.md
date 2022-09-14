@@ -36,4 +36,4 @@ Chenxi Li switched to coding part.
 Pin Lin switched to database system management.
 
 
-Yifan Zhu switched to UX/ UI design part.
+Yifan Zhu switched to game content design part.
