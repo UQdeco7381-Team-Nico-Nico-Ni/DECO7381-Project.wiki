@@ -22,8 +22,18 @@ Finished the navigation part in the back stage.
 # 3.Switch roles
 Our team switched roles this week to make sure that everyone did different jobs.
 Yibo Liu as our team leader charge for the big picture as always.
+
+
 Zi wang switched to coding part.
+
+
 Junkai Feng switched to database system management.
+
+
 Chenxi Li switched to coding part.
+
+
 Pin Lin switched to database system management.
+
+
 Yifan Zhu switched to UX/ UI design part.
