@@ -21,6 +21,8 @@ Finished the navigation part in the back stage.
 
 # 3.Switch roles
 Our team switched roles this week to make sure that everyone did different jobs.
+
+
 Yibo Liu as our team leader charge for the big picture as always.
 
 
