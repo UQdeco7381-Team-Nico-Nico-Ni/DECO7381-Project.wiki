@@ -16,6 +16,7 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [Week 7 Progress](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week7-Progress)
 
+[Week 8 Next Stage](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week-8-Towards-the-next-stage)
 
 ### Design Index:
 [Design Guideline](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/game_demo/wiki/Design-Guideline)
