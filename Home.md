@@ -12,6 +12,8 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [SOW feedback](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/SOW-feedback)
 
+[Site Map](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Site-Map)
+
 [Week 6 Presentation Feedback](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week-6-Presentation-Feedback)
 
 [Week 7 Progress](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week7-Progress)
