@@ -1,4 +1,4 @@
-1.Code part
+# 1.Code part
 (1) Completed the countdown function
 
 
@@ -15,3 +15,11 @@
 
 
 <img src="https://user-images.githubusercontent.com/110754922/191405304-68a80d3c-18fd-4c55-8416-e7feeeb9ea84.jpg" width=380px height=540px>
+
+# 2. Design part
+(1)UI Design User Profile Screen
+https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-User-Profile-Screen
+(2)UI Design Home Screen
+https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-Home-Screen
+(3)UI Design Leaderboard Screen
+https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-Leaderboard-Screen
