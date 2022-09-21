@@ -18,8 +18,19 @@
 
 # 2. Design part
 (1)UI Design User Profile Screen
+
+
 https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-User-Profile-Screen
 (2)UI Design Home Screen
+
+
 https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-Home-Screen
 (3)UI Design Leaderboard Screen
+
+
 https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-Leaderboard-Screen
+
+# 3.Other part
+
+
+Ethical part
