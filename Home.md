@@ -33,6 +33,8 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [UI Design Home Screen](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-Home-Screen)
 
+[UI Design Leaderboard Screen](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-Leaderboard-Screen)
+
 ### Code Index:
 [Tech Frameworks and Features](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Tech-Frameworks-and-Features)
 
