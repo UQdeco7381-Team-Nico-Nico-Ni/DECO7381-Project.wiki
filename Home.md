@@ -9,7 +9,7 @@ You can use the navigation bar on the right or below to find the page you're loo
 [Project Plan](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Project-Plan)
 
 [Team Charter](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Team-Charter)
-
+[Ethical Principles](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Ethical-Principles)
 [SOW feedback](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/SOW-feedback)
 
 [Site Map](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Site-Map)
