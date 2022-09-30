@@ -23,3 +23,6 @@ Tell our users to notify us immediately if a stranger tries to start a conversat
 
 ### 4. Limit game purchases
 This is a public welfare project, and there will be no cost issues. Likewise, no part of the gambling nature will appear in our game.
+
+
+![image](https://user-images.githubusercontent.com/110754922/193236819-e0439445-52ec-4051-8b8f-12bda480f5f2.png)
