@@ -18,3 +18,5 @@ https://www.aconvert.com/document/xlsx-to-json/
 4. Achieved the random cards sort logic.
 
 ![2afcd29601a7d8c7f0f2d2a0295b254](https://user-images.githubusercontent.com/110754922/194002261-4610a229-f22d-412e-8b43-f492e9f4c42a.png)
+
+And we also did great job in our personal review!
