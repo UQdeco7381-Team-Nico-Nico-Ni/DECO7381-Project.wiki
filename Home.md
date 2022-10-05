@@ -24,6 +24,8 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [Week 9](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week-9)
 
+[Week 10](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/week10)
+
 ### Structure Index:
 [App Overviews](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/App-Overviews)
 
