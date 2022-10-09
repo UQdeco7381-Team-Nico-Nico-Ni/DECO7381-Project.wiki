@@ -46,7 +46,7 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [UI Design Leaderboard Screen](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-Leaderboard-Screen)
 
-[[UI Design Game Interface]](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-Game-Interface) 
+[UI Design Game Interface](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/UI-Design-Game-Interface) 
 
 ### Code Index:
 [Tech Frameworks and Features](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Tech-Frameworks-and-Features)
