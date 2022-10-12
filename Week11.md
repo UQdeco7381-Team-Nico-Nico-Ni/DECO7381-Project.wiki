@@ -20,3 +20,4 @@
 
 # Exhibit
 1.Wrote the details of the video
+https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Vedio-Draft
