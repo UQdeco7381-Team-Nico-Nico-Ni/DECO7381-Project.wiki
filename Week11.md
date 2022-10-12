@@ -6,7 +6,7 @@
 
 ![74c7a146f9ae24c844e2dc0b1cd1a3f](https://user-images.githubusercontent.com/110754922/195238347-4d41a728-804e-49c5-8ac3-8951a79d6492.png)
 
-<img src="https://user-images.githubusercontent.com/110754922/195238347-4d41a728-804e-49c5-8ac3-8951a79d6492.png" width=380px height=400px>
+<img src="https://user-images.githubusercontent.com/110754922/195238347-4d41a728-804e-49c5-8ac3-8951a79d6492.png" width=380px height=800px>
 
 
 ![74c7a146f9ae24c844e2dc0b1cd1a3f](https://user-images.githubusercontent.com/110754922/195238361-1ae9f2b7-917c-4113-a741-75d5b5426561.png)
