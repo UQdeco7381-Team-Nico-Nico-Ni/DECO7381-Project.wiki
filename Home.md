@@ -16,7 +16,7 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [Site Map](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Site-Map)
 
-### Weekly Documentation:
+### Weekly Index:
 
 [Week 6](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week-6-Presentation-Feedback)
 
