@@ -12,6 +12,8 @@
 
 
 3.The trash can was imported into the game interface, and the re-screened image materials were also updated in the code base.
+
+
 ![b8c7b9e1259b9b7baeee2e9008c2f41](https://user-images.githubusercontent.com/110754922/195238484-b025bd71-2766-4ce0-9a35-cf7ccf955b56.png)
 
 
