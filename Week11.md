@@ -3,9 +3,6 @@
 
 2.Made the styling of the main interface and login signin and redesigned the mainMenu.
 
-
-![74c7a146f9ae24c844e2dc0b1cd1a3f](https://user-images.githubusercontent.com/110754922/195238347-4d41a728-804e-49c5-8ac3-8951a79d6492.png)
-
 <img src="https://user-images.githubusercontent.com/110754922/195238347-4d41a728-804e-49c5-8ac3-8951a79d6492.png" width=380px height=800px>
 
 
