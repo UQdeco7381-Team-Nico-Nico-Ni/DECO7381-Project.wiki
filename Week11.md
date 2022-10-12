@@ -1,4 +1,4 @@
-]
+# Code and Design
 
 1.Inappropriate image material updated.
 
@@ -18,5 +18,5 @@
 
 ![b8c7b9e1259b9b7baeee2e9008c2f41](https://user-images.githubusercontent.com/110754922/195238484-b025bd71-2766-4ce0-9a35-cf7ccf955b56.png)
 
-
-4.Wrote the details of the video
+# Exhibit
+1.Wrote the details of the video
