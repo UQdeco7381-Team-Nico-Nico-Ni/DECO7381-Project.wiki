@@ -16,6 +16,8 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [Site Map](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Site-Map)
 
+### Weekly Documentation:
+
 [Week 6](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week-6-Presentation-Feedback)
 
 [Week 7](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week7-Progress)
@@ -28,7 +30,6 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [Week 11](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week11)
 
-[Vedio Draft](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Vedio-Draft)
 
 ### Structure Index:
 [App Overviews](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/App-Overviews)
@@ -62,4 +63,6 @@ You can use the navigation bar on the right or below to find the page you're loo
 ### Research Index:
 [Garbage classification information](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Garbage-classification-information)
 
+### Exhibition:
 
+[Vedio Draft](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Vedio-Draft)
