@@ -30,3 +30,5 @@ Wendy One: Used in game button design
 ### update
 ![75F149DA-C0CA-4C19-AB08-BD0749992B4E](https://user-images.githubusercontent.com/93024036/190047655-4d396e7a-a0e6-47ab-9e12-9829db6369aa.jpeg)
 
+### Represent poster
+![WeChat Image_20221017000154](https://user-images.githubusercontent.com/93024036/196039818-ab849f97-5b31-4095-a4c8-ec749f936156.jpg)
