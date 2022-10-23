@@ -30,7 +30,7 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [Week 11](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week11)
 
-[Week 11](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week-12)
+[Week 12](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Week-12)
 
 
 ### Structure Index:
