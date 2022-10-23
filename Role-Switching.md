@@ -3,13 +3,10 @@ the advice of our tutor to ensure that each group member stepped out of his comf
 and did other things that he was not the best at. Doing this ensures that everyone has a
 better understanding and awareness of the project, and at the same time does not do
 things in one area, but looks at the problem from the overall picture of the whole project.
-Name Original Position New Position
-Yibo Liu Coder Database Management
-Junkai Feng Running documents Database Management
-Yifan Zhu Coder Designer
-Pin Lin Designer Coder
-Chenxi Li Designer Running documents
-Zi Wang Designer Coder
+
+
+![image](https://user-images.githubusercontent.com/110754922/197368751-eb381329-9a51-4fde-a7ab-93c9c8f80be4.png)
+
 We did encounter some issues when switching roles, and we were a bit slower than before,
 but our team felt it was worth it. When we get stuck, we seek the help of other members
 who were originally in this position. Fortunately, the members of our group are very united,
