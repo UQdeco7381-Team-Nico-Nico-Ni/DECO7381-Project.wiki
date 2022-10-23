@@ -12,11 +12,11 @@ You can use the navigation bar on the right or below to find the page you're loo
 
 [Ethical Principles](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Ethical-Principles)
 
-[SOW feedback](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/SOW-feedback)
+[SOW Feedback](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/SOW-feedback)
 
 [Site Map](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Site-Map)
 
-[Role switching](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Role-Switching)
+[Role Switching](https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Role-Switching)
 
 ### Weekly Index:
 
