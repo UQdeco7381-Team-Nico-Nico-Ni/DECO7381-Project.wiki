@@ -18,6 +18,14 @@
 
 ![b8c7b9e1259b9b7baeee2e9008c2f41](https://user-images.githubusercontent.com/110754922/195238484-b025bd71-2766-4ce0-9a35-cf7ccf955b56.png)
 
+
+4. Email Adress changed to protect users' privacy
+![24bddd5ff3e87b8cdd768f1dc1eed8e](https://user-images.githubusercontent.com/110754922/197772761-77bc4c83-bb0a-4cce-89e6-7f167d39dc58.png)
+![1f4ebee4251c0585e4eae535690471c](https://user-images.githubusercontent.com/110754922/197772802-bdf8ccf7-e239-492e-874b-868a3a7e1778.png)
+
+
+
+
 # Exhibit
 1.Wrote the details of the video
 https://github.com/UQdeco7381-Team-Nico-Nico-Ni/DECO7381-Project/wiki/Vedio-Draft
