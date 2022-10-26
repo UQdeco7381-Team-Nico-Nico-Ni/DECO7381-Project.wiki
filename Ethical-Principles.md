@@ -25,4 +25,12 @@ Tell our users to notify us immediately if a stranger tries to start a conversat
 This is a public welfare project, and there will be no cost issues. Likewise, no part of the gambling nature will appear in our game.
 
 
+### 5.Design
+In terms of design, we need to take into account our target group and try to use child-friendly design solutions and color palettes
+
+
+### 6.Privacy
+In terms of privacy, children's privacy is equally important and cannot be ignored, so it is also crucial to take appropriate measures to protect children's privacy.
+
+
 ![image](https://user-images.githubusercontent.com/110754922/193236819-e0439445-52ec-4051-8b8f-12bda480f5f2.png)
